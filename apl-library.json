@@ -1,20 +1,20 @@
 {
-  "name": "geojson_pydantic",
-  "package": "geojson-pydantic",
-  "version": "1.0.0",
-  "title": "مكتبة geojson_pydantic — مكتبة geojson_pydantic للغة APL للغة APL",
-  "description": "مكتبة geojson_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة geojson_pydantic.",
-  "entry": "geojson_pydantic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "geojson-pydantic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "geojson_pydantic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-geojson_pydantic"
+ "name": "geojson_pydantic",
+ "package": "geojson-pydantic",
+ "version": "1.0.0",
+ "title": "مكتبة geojson_pydantic للغة APL",
+ "description": "مكتبة geojson_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة geojson_pydantic.",
+ "entry": "geojson_pydantic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "geojson-pydantic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "geojson_pydantic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-geojson_pydantic"
 }
